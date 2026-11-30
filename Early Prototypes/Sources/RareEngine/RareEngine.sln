@@ -1,0 +1,17 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RareEngine", "RareEngine\RareEngine.csproj", "{499ffaf8-b0c5-4b4d-9d3a-5e941dc9b36c}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{499FFAF8-B0C5-4B4D-9D3A-5E941DC9B36C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{499FFAF8-B0C5-4B4D-9D3A-5E941DC9B36C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{499FFAF8-B0C5-4B4D-9D3A-5E941DC9B36C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{499FFAF8-B0C5-4B4D-9D3A-5E941DC9B36C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

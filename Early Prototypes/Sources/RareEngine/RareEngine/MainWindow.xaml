@@ -1,0 +1,73 @@
+﻿<Window
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:local="clr-namespace:RareEngine" xmlns:d="http://schemas.microsoft.com/expression/blend/2008" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" mc:Ignorable="d" x:Name="RareEngine" x:Class="RareEngine.MainWindow"
+        Title="RareEngine" Height="540" Width="960" FontFamily="Myriad Pro Light SemiExt" BorderBrush="White" OpacityMask="White" Visibility="Visible" Icon="RareEngine.ico" WindowStartupLocation="CenterOwner" HorizontalContentAlignment="Center" BorderThickness="0" AllowsTransparency="True" WindowStyle="None">
+	<Window.Resources>
+		<Storyboard x:Key="OnMouseDown1"/>
+	</Window.Resources>
+	<Window.Triggers>
+		<EventTrigger RoutedEvent="Control.MouseDoubleClick"/>
+	</Window.Triggers>
+	<Window.Background>
+		<ImageBrush ImageSource="Scene view.png"/>
+	</Window.Background>
+	<Grid ClipToBounds="True" GotFocus="opn">
+		<VisualStateManager.VisualStateGroups>
+			<VisualStateGroup x:Name="Quit"/>
+		</VisualStateManager.VisualStateGroups>
+		<Grid.ColumnDefinitions>
+			<ColumnDefinition Width="46*"/>
+			<ColumnDefinition Width="471*"/>
+		</Grid.ColumnDefinitions>
+		<Button x:Name="button" Grid.Column="1" HorizontalAlignment="Left" Margin="775.584,0,0,0" VerticalAlignment="Top" Width="33" Height="32" RenderTransformOrigin="1,0" ClickMode="Press" ToolTip="Убрать" ClipToBounds="True" BorderThickness="0" Content="" Click="min" IsHitTestVisible="True">
+			<Button.Foreground>
+				<ImageBrush/>
+			</Button.Foreground>
+			<Button.CacheMode>
+				<BitmapCache/>
+			</Button.CacheMode>
+			<Button.ContextMenu>
+				<ContextMenu/>
+			</Button.ContextMenu>
+			<Button.BindingGroup>
+				<BindingGroup/>
+			</Button.BindingGroup>
+			<Button.Background>
+				<ImageBrush ImageSource="Minim.png"/>
+			</Button.Background>
+		</Button>
+		<Button Content="" Grid.Column="1" HorizontalAlignment="Left" Margin="808.584,0,0,0" VerticalAlignment="Top" Width="33" Height="32" RenderTransformOrigin="1,0" ClickMode="Press" ToolTip="Увеличить" ClipToBounds="True" BorderThickness="0" Click="max">
+			<Button.Foreground>
+				<ImageBrush/>
+			</Button.Foreground>
+			<Button.CacheMode>
+				<BitmapCache/>
+			</Button.CacheMode>
+			<Button.ContextMenu>
+				<ContextMenu/>
+			</Button.ContextMenu>
+			<Button.BindingGroup>
+				<BindingGroup/>
+			</Button.BindingGroup>
+			<Button.Background>
+				<ImageBrush ImageSource="Maxim.png"/>
+			</Button.Background>
+		</Button>
+		<Button Content="" Grid.Column="1" HorizontalAlignment="Left" Margin="841.584,0,0,0" VerticalAlignment="Top" Width="33" Height="32" RenderTransformOrigin="1,0" ClickMode="Press" ToolTip="Закрыть" ClipToBounds="True" BorderThickness="0" OpacityMask="White" Click="quit">
+			<Button.Foreground>
+				<ImageBrush/>
+			</Button.Foreground>
+			<Button.CacheMode>
+				<BitmapCache/>
+			</Button.CacheMode>
+			<Button.BindingGroup>
+				<BindingGroup/>
+			</Button.BindingGroup>
+			<Button.Background>
+				<ImageBrush ImageSource="Close.png"/>
+			</Button.Background>
+		</Button>
+        
+	</Grid>
+</Window>
