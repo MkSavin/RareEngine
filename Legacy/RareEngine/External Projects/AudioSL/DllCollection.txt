@@ -1,0 +1,2 @@
+Programm witch creates from audio audioScript and you can edit this scripts.
+Also can create packages of this files how AudioSLC

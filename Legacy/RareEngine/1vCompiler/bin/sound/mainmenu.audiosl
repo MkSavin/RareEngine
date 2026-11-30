@@ -1,0 +1,28 @@
+name Shoot
+aktel 15 15
+chestel 19 18
+sol 16 17
+end;
+name Background
+aktel 10 10
+chestel 15 14
+sol 11 12
+aktel 10 10
+chestel 15 14
+sol 11 12
+aktel 10 10
+chestel 15 14
+sol 11 12
+aktel 10 10
+chestel 15 14
+sol 11 12
+aktel 10 10
+chestel 15 14
+sol 11 12
+aktel 10 10
+chestel 15 14
+sol 11 12
+aktel 10 10
+chestel 15 14
+sol 11 12
+end;
